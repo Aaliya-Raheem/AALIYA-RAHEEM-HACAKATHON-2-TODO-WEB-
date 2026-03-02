@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+python-gemini-sdk # Placeholder, might be named differently
+python-multipart
+langchain # Or similar library for RAG capabilities
